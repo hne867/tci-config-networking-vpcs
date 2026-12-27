@@ -1,0 +1,11 @@
+vrf:
+  name: qa-robot-30ec85fe02e7
+routing:
+  access_availability_zone_ids:
+  - euw2-az2
+  - euw2-az3
+  ipam:
+    primary_cidr: 10.248.236.0/24
+    additional_cidrs: []
+  transit_gateway:
+    id: tgw-0e66562d9a20c7dc6
